@@ -23,7 +23,7 @@ const entries = [
       { src: "images/11-27/lunchguests.JPEG", caption: "The amuse-bouche: old friends and their families!"},
       { src: "images/11-27/strawberry.JPEG", caption: "What a fragrant, juicy surprise!"},
       { src: "images/11-27/watertrail.JPG", caption: "Feels close to home. Not pictured: some 50+ friendly retirees in floral tour buses."},
-      { src: "images/11-27/fallcolor.JPG", caption: "I came to this particular mountain for fall colors, but the public bus does not reach those trails. These spark in the green and the chilly wind are proof enough."},
+      { src: "images/11-27/fallcolor.JPG", caption: "I came to this particular mountain for fall colors, but the public bus does not reach those trails. These sparks in the green and the chilly wind are proof enough."},
       { src: "images/11-27/mirrorsmile.JPG", caption: "Before I decided to cut my hair."},
       { src: "images/11-27/templelights.JPG", caption: "Some 470-odd stairs later."},
       { src: "images/11-27/bongbong.JPG", caption: "Bong bong train! You'll never guess what sound it makes"},
